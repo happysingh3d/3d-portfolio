@@ -260,20 +260,20 @@ const PROJECTS = [
   },
   {
     "id": "proj-016",
-    "title": "Harpreet Singh - Recent Animation \u2014 Part 2",
+    "title": "Hand-Keyed Lip Sync",
     "category": "3d-animation",
     "tags": [
       "3D Animation",
       "Real-time",
       "3D"
     ],
-    "coverImage": "thumbnails/animation_02_JfQyXMEa9kn.png",
-    "description": "3D CG Artist project showcasing Harpreet Singh - Recent Animation (Part 2).",
+    "coverImage": "thumbnails/hand-keyed-lip-sync.webp",
+    "description": "A hand-keyed Maya lip-sync and upper-body performance study.",
     "client": "Personal Project",
     "year": "2024",
     "media": [
-      "thumbnails/animation_02_JfQyXMEa9kn.png",
-      "https://www-ccv.adobe.io/v1/player/ccv/JfQyXMEa9kn/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+      "thumbnails/hand-keyed-lip-sync.webp",
+      "videos/embed-hand-keyed-lip-sync.html"
     ]
   },
   {
