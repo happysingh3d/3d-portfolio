@@ -675,6 +675,30 @@ footer span.hi{color:var(--gray);}
   footer{padding:20px 28px;flex-direction:column;gap:10px;text-align:center;}
 }
   .lb-views{position:absolute;left:14px;bottom:14px;display:flex;gap:8px;z-index:2}.lb-view{all:unset;cursor:pointer;width:84px;border:1px solid var(--border);opacity:.6;background:var(--bg2);transition:opacity .2s,border-color .2s}.lb-view:hover{opacity:.9}.lb-view.on{opacity:1;border-color:var(--gold)}.lb-view img{display:block;width:100%}@media(max-width:700px){.lb-view{width:60px}}
+
+/* Selected 3D projects */
+.nav-links .ps-nav{display:none}
+@media(min-width:960px){.nav-links .ps-nav{display:inline}}
+#selected-projects{position:relative;z-index:1;padding:clamp(60px,8vw,112px) clamp(22px,6vw,112px);scroll-margin-top:58px}
+#selected-projects .ps-intro{margin:15px 0 38px;color:var(--gray2);line-height:1.6;max-width:62ch}
+.ps-project{padding:24px 0;border-top:1px solid var(--border);scroll-margin-top:66px}
+.ps-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.ps-heading h3{font:700 clamp(23px,3.5vw,38px)/1.1 var(--font-h)}
+.ps-type,.ps-play{font:400 11px/1.4 var(--font-m);color:var(--gold2)}
+.ps-type{text-transform:uppercase;letter-spacing:.12em;margin-bottom:5px}
+.ps-play{padding:9px 12px;border:1px solid var(--border);text-decoration:none}
+.ps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.ps-grid a{display:block;background:var(--bg2);border:1px solid var(--border);color:var(--white);text-decoration:none}
+.ps-grid img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#080706}
+.ps-grid span{display:block;padding:9px 11px;font:400 11px/1.4 var(--font-m)}
+.ps-grid a:hover,.ps-play:hover{border-color:var(--gold)}
+.ps-grid a:focus-visible,.ps-play:focus-visible,#ps-close:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+#ps-viewer{position:fixed;inset:0;margin:auto;max-width:min(94vw,1200px);width:fit-content;max-height:92vh;border:1px solid var(--border);padding:12px;background:var(--bg2);color:var(--white);cursor:auto}
+#ps-viewer::backdrop{background:rgba(0,0,0,.83)}
+#ps-viewer .ps-viewer-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:8px;font:400 12px var(--font-m)}
+#ps-close{background:none;color:var(--white);border:1px solid var(--border);padding:8px 10px;cursor:pointer}
+#ps-media img,#ps-media video{display:block;max-width:100%;max-height:75vh;object-fit:contain}
+#ps-media video{width:min(84vw,1120px)}
 </style>
 </head>
 <body>
@@ -700,6 +724,7 @@ footer span.hi{color:var(--gray);}
   <div class="nav-links">
     <a href="#about">ABOUT</a>
     <a href="#craft">MODELING</a>
+    <a href="#selected-projects" class="ps-nav">PROJECTS</a>
     <a href="#work-wrap">IN MOTION</a>
     <a href="#skills">SKILLS</a>
     <a href="#contact">CONTACT</a>
@@ -1102,6 +1127,67 @@ footer span.hi{color:var(--gray);}
 <div class="divider"></div>
 
 <!-- ══════════ IN MOTION — RIGGING / SKINNING / ANIMATION / LIGHTING ══════════ -->
+
+<section id="selected-projects" aria-labelledby="ps-title">
+  <div class="sec-label">/ SELECTED 3D PROJECTS</div>
+  <h2 class="sec-title" id="ps-title">PROJECTS.</h2>
+  <p class="ps-intro">Original AI-assisted studies in hard-surface modeling, texturing, animation and interactive simulation. Art directed and reviewed by Happy Singh, built with Codex.</p>
+  <article class="ps-project" id="study-cutline" aria-labelledby="study-cutline-name">
+    <div class="ps-heading"><div><p class="ps-type">Browser prototype</p><h3 id="study-cutline-name">Cutline</h3></div><a class="ps-play" href="/assets/projects/cutline.mp4" data-ps-video data-ps-title="Cutline · Gameplay">▶ Play video</a></div>
+    <div class="ps-grid"><a href="/assets/projects/cutline-gameplay.webp" data-ps-title="Cutline · Gameplay"><img width="1920" height="1080" src="/assets/projects/cutline-gameplay.webp" alt="Yellow excavator pouring gravel into the striped bay in a quarry" loading="lazy" decoding="async"><span>Gameplay</span></a>
+    <a href="/assets/projects/cutline-cycles.webp" data-ps-title="Cutline · Cycles render"><img width="1920" height="1080" src="/assets/projects/cutline-cycles.webp" alt="Rear three-quarter view of the excavator with a loaded bucket above a gravel pile" loading="lazy" decoding="async"><span>Cycles render</span></a>
+    <a href="/assets/projects/cutline-rear-quarter.webp" data-ps-title="Cutline · Rear three-quarter view"><img width="1920" height="1080" src="/assets/projects/cutline-rear-quarter.webp" alt="The excavator from behind, with the tracks, counterweight and loaded bucket visible beside the gravel pile" loading="lazy" decoding="async"><span>Rear three-quarter view</span></a>
+    <a href="/assets/projects/cutline-bucket-linkage.webp" data-ps-title="Cutline · Bucket linkage"><img width="1920" height="1080" src="/assets/projects/cutline-bucket-linkage.webp" alt="Close view of the pivot and linkage holding the bucket full of rocks beside the cab" loading="lazy" decoding="async"><span>Bucket linkage</span></a></div>
+  </article>
+  <article class="ps-project" id="study-aster" aria-labelledby="study-aster-name">
+    <div class="ps-heading"><div><p class="ps-type">Blender film</p><h3 id="study-aster-name">Aster Surveyor</h3></div><a class="ps-play" href="/assets/projects/aster-surveyor.mp4" data-ps-video data-ps-title="Aster Surveyor · Docking film">▶ Play video</a></div>
+    <div class="ps-grid"><a href="/assets/projects/aster-surveyor.webp" data-ps-title="Aster Surveyor · Orbital approach"><img width="1920" height="1080" src="/assets/projects/aster-surveyor.webp" alt="Ivory and teal research ship with an amber-lit cockpit above a blue ice moon" loading="lazy" decoding="async"><span>Orbital approach</span></a>
+    <a href="/assets/projects/aster-latch.webp" data-ps-title="Aster Surveyor · Docking latch"><img width="1920" height="1080" src="/assets/projects/aster-latch.webp" alt="Open jaws of the telescoping latch approaching the station’s receiver pin" loading="lazy" decoding="async"><span>Docking latch</span></a>
+    <a href="/assets/projects/aster-aft-engines.webp" data-ps-title="Aster Surveyor · Twin engines"><img width="1920" height="1080" src="/assets/projects/aster-aft-engines.webp" alt="Aster from the rear, with two graphite engine housings and six glowing bars above the icy horizon" loading="lazy" decoding="async"><span>Twin engines</span></a>
+    <a href="/assets/projects/aster-underside-pallet.webp" data-ps-title="Aster Surveyor · Underside and sample pallet"><img width="1920" height="1080" src="/assets/projects/aster-underside-pallet.webp" alt="Six containers secured under the hull between the survey booms, with the docking latches extended" loading="lazy" decoding="async"><span>Underside and sample pallet</span></a></div>
+  </article>
+  <article class="ps-project" id="study-slipway" aria-labelledby="study-slipway-name">
+    <div class="ps-heading"><div><p class="ps-type">Browser prototype</p><h3 id="study-slipway-name">Slipway</h3></div><a class="ps-play" href="/assets/projects/slipway.mp4" data-ps-video data-ps-title="Slipway · Gameplay">▶ Play video</a></div>
+    <div class="ps-grid"><a href="/assets/projects/slipway.webp" data-ps-title="Slipway · Gameplay"><img width="1920" height="1080" src="/assets/projects/slipway.webp" alt="Orange Vela GT on the starting grid, with overhead lights reflected in the wet track" loading="lazy" decoding="async"><span>Gameplay</span></a>
+    <a href="/assets/projects/slipway-vela-gt-rear-right.webp" data-ps-title="Slipway · Vela GT · Rear right"><img width="1920" height="1080" src="/assets/projects/slipway-vela-gt-rear-right.webp" alt="Rear right view of the orange car with its spoiler and red tail lights reflected in the wet circuit" loading="lazy" decoding="async"><span>Vela GT · Rear right</span></a>
+    <a href="/assets/projects/slipway-vela-gt-low-front-left.webp" data-ps-title="Slipway · Vela GT · Low front left"><img width="1920" height="1080" src="/assets/projects/slipway-vela-gt-low-front-left.webp" alt="Low front left view of the Vela GT with bright headlights, a wet track and pine trees behind it" loading="lazy" decoding="async"><span>Vela GT · Low front left</span></a></div>
+  </article>
+  <article class="ps-project" id="study-merewick" aria-labelledby="study-merewick-name">
+    <div class="ps-heading"><div><p class="ps-type">Blender environment</p><h3 id="study-merewick-name">Merewick</h3></div></div>
+    <div class="ps-grid"><a href="/assets/projects/merewick.webp" data-ps-title="Merewick · Dawn approach"><img width="1920" height="960" src="/assets/projects/merewick.webp" alt="Headlights reflect on a rain-soaked platform as an orange train approaches Merewick at dawn" loading="lazy" decoding="async"><span>Dawn approach</span></a>
+    <a href="/assets/projects/merewick-north-end.webp" data-ps-title="Merewick · North end"><img width="1920" height="1080" src="/assets/projects/merewick-north-end.webp" alt="Red lights on the end of train 618 beside a wet platform stretching into the dawn mist" loading="lazy" decoding="async"><span>North end</span></a>
+    <a href="/assets/projects/merewick-platform-two.webp" data-ps-title="Merewick · Platform two"><img width="1920" height="1080" src="/assets/projects/merewick-platform-two.webp" alt="Open train doors beneath the platform 2 sign, with warm light on the wet paving" loading="lazy" decoding="async"><span>Platform two</span></a></div>
+  </article>
+</section>
+<div class="divider"></div>
+<dialog id="ps-viewer" aria-labelledby="ps-viewer-title">
+  <div class="ps-viewer-head"><strong id="ps-viewer-title"></strong><form method="dialog"><button id="ps-close" autofocus>Close</button></form></div>
+  <div id="ps-media"></div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('ps-viewer');
+  const media = document.getElementById('ps-media');
+  const title = document.getElementById('ps-viewer-title');
+  let opener;
+  document.getElementById('selected-projects').addEventListener('click', (event) => {
+    const anchor = event.target.closest('a[data-ps-title]');
+    if (!anchor || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || typeof dialog.showModal !== 'function') return;
+    event.preventDefault();
+    opener = anchor;
+    title.textContent = anchor.dataset.psTitle;
+    const video = anchor.hasAttribute('data-ps-video');
+    const item = document.createElement(video ? 'video' : 'img');
+    if (video) { item.controls = true; item.playsInline = true; item.preload = 'metadata'; item.setAttribute('aria-label', title.textContent); }
+    else { item.alt = anchor.querySelector('img').alt; }
+    item.src = anchor.href;
+    media.replaceChildren(item);
+    dialog.showModal();
+  });
+  dialog.addEventListener('close', () => { media.replaceChildren(); opener?.focus(); });
+})();
+</script>
+
 <div id="work-wrap">
   <div class="work-left">
     <div class="sec-label reveal">/ 02B — RIGGING · SKINNING · ANIMATION · LIGHTING</div>
